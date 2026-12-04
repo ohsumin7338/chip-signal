@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T14:39:03.954Z",
+  "checked_at": "2026-12-04T14:40:36.196Z",
   "files": 76,
   "responses": 7,
   "statuses": {
@@ -13,7 +13,7 @@
   },
   "git": {
     "scanned": true,
-    "commits": 1
+    "commits": 3
   },
   "secrets": {
     "findings": 0,
