@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T14:27:58.168Z",
+  "checked_at": "2026-12-04T14:39:03.954Z",
   "files": 76,
   "responses": 7,
   "statuses": {
@@ -12,8 +12,8 @@
     "/package.json": 404
   },
   "git": {
-    "scanned": false,
-    "commits": 0
+    "scanned": true,
+    "commits": 1
   },
   "secrets": {
     "findings": 0,
