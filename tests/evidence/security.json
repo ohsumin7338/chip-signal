@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-04T14:40:36.196Z",
-  "files": 76,
+  "checked_at": "2026-12-04T15:15:49.474Z",
+  "files": 77,
   "responses": 7,
   "statuses": {
     "/": 200,
@@ -13,7 +13,7 @@
   },
   "git": {
     "scanned": true,
-    "commits": 3
+    "commits": 5
   },
   "secrets": {
     "findings": 0,
