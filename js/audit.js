@@ -78,7 +78,7 @@ export function evaluate(n, ctx) {
     if (n === 23) return bool(ctx.evidenceChecks.every((c) => c.ok === true && c.receiptOk), '두 기록의 원본·저장·화면·영수증 대조');
     return bool(ctx.evidenceDelta.ok, `재계산 ${ctx.evidenceDelta.recomputed} / 화면 ${ctx.evidenceDelta.shown}`);
   }
-  if (PLAN[n] === ACCESS) return unknown('공개 배포 전입니다');
+  if (PLAN[n] === ACCESS) return unknown('이 화면은 자기 주소의 공개 여부를 판정할 수 없습니다. 제출할 두 URL을 새 시크릿 창에서 직접 확인합니다');
   return unknown('제출 단계에서 확인합니다');
 }
 

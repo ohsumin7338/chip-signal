@@ -376,9 +376,11 @@ async function boot() {
   route();
   try { await reload(); } catch (e) { app.storageError = e.message; }
   renderLive(); renderMarket(); renderSemi(); renderIntegrity();
-  app.evidence = await getJson('data/live/evidence.json').then((d) => { d.records.forEach((r) => validateReading(r.reading)); return d; }).catch(() => ({ records: [] }));
-  app.registry = await getJson('assets/studio-task-assets/t04-real-information-board/criterion-registry.json').catch(() => null);
-  app.security = await getJson('tests/evidence/security.json').catch(() => null);
+  [app.evidence, app.registry, app.security] = await Promise.all([
+    getJson('data/live/evidence.json').then((d) => { d.records.forEach((r) => validateReading(r.reading)); return d; }).catch(() => ({ records: [] })),
+    getJson('assets/studio-task-assets/t04-real-information-board/criterion-registry.json').catch(() => null),
+    getJson('tests/evidence/security.json').catch(() => null)
+  ]);
   renderLive();
   const first = {};
   first.done = new Promise((r) => { first.resolve = r; });

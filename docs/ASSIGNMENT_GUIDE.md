@@ -15,11 +15,17 @@ ALEPH Studio → 과제 4 → 제출 준비 → "선택 과정 기록 남기기"
 
 영수증의 `server_created_at`은 KST로 2026-12-04여야 이 기록과 짝이 됩니다.
 
-## 2일차 (KST 날짜가 바뀐 뒤)
-1. `npm run collect` — 실제로 다시 조회해 두 번째 기록을 만들고 영수증에 넣을 4개 값을 출력합니다.
-2. 같은 KST 날짜 안에 두 번째 영수증을 발급받습니다.
+## 2일차 (2026-12-05 KST) — 기록 확보, 플랫폼 기록 2건 저장됨
+`npm run collect`로 새로 조회한 값입니다. 플랫폼 화면에 "현재 과정 기록 2개 · 2026-12-04 · 2026-12-05"로 표시되는 것을 확인했습니다.
 
-주말·휴일에는 새 고시가 없어 값이 같을 수 있습니다. 그때는 변화 0이 맞는 결과입니다.
+| 필드 | 값 |
+|---|---|
+| source_url | `https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml` |
+| source_observed_at | `2026-12-04T14:56:20.000Z` |
+| normalized_value | `1425.57` |
+| unit | `KRW/EUR` |
+
+정확히 2건이 되었으므로 기록 버튼을 더 누르지 않습니다.
 
 ## 영수증 대조 (각각 한 번)
 ```
@@ -35,4 +41,4 @@ npm run verify:records
 2. 커밋한 뒤 `npm run verify:security`로 이력까지 검사합니다. 결과 파일도 커밋합니다.
 3. 공개 GitHub 저장소에 올리고 Vercel에서 가져옵니다. 환경변수는 필요 없습니다.
 4. Vercel의 Deployment Protection이 꺼져 있는지 확인하고 새 시크릿 창에서 두 URL을 엽니다.
-5. 소스 URL은 `https://github.com/<계정>/<저장소>/tree/<40자리 커밋>` 형식입니다.
+5. 소스 URL은 `https://github.com/<계정>/<저장소>/commit/<40자리 커밋>` 형식입니다.

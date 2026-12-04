@@ -87,8 +87,8 @@ export async function sha256Hex(bytes) {
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, '0')).join('');
 }
 
-export async function getJson(url) {
-  const res = await fetch(url, { cache: 'no-store' });
+export async function getJson(url, deadlineMs = 12_000) {
+  const res = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(deadlineMs) });
   if (!res.ok && !res.headers.get('content-type')?.includes('json')) throw new Error(`HTTP ${res.status}`);
   return res.json();
 }

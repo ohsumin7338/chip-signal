@@ -1,10 +1,10 @@
 # 제출문
 
 ## 1. 결과물 URL
-(배포 후 HTTPS 주소 1개)
+https://chip-signal-ohsumin7338.vercel.app
 
 ## 2. 소스 URL
-(전체 커밋 ID가 들어간 공개 주소 1개)
+`https://github.com/ohsumin7338/chip-signal/commit/<40자리 커밋>` — 마지막 커밋을 넣습니다.
 
 ## 3. 짧은 확인 방법
 - **어디로 가나요?** 결과물 URL을 새 시크릿 창에서 엽니다. 첫 화면이 Overview입니다.

@@ -46,6 +46,50 @@
         "server_created_at": null,
         "payload": null
       }
+    },
+    {
+      "record_id": "live-ecb-eur-krw-2026-12-05",
+      "signal_id": "ecb-eur-krw",
+      "record_date": "2026-12-05",
+      "normalized_value": 1425.57,
+      "unit": "KRW/EUR",
+      "first_fetched_at": "2026-12-04T15:08:13.687Z",
+      "last_fetched_at": "2026-12-04T15:08:13.687Z",
+      "reading": {
+        "signal_id": "ecb-eur-krw",
+        "normalized_value": 1425.57,
+        "unit": "KRW/EUR",
+        "source_name": "European Central Bank (ECB)",
+        "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+        "source_time": "2026-12-04T14:56:20.000Z",
+        "fetched_at": "2026-12-04T15:08:13.687Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-05"
+      },
+      "saved_at": "2026-12-04T15:08:13.724Z",
+      "source": {
+        "reference_date": "2026-12-04",
+        "raw_rate": "1425.57",
+        "data_type": "daily_reference_rate",
+        "last_modified": "Fri, 04 Dec 2026 14:56:20 GMT"
+      },
+      "attempt": {
+        "started_at": "2026-12-04T15:08:12.710Z",
+        "finished_at": "2026-12-04T15:08:13.687Z",
+        "duration_ms": 977,
+        "upstream_status": 200
+      },
+      "raw": {
+        "path": "data/live/raw/2026-12-05.ecb-daily.xml",
+        "bytes": 1547,
+        "sha256": "63c0170345035905baf0adfbbc4f9977cef0175f61a28ba4c15f0f950e917628",
+        "content_type": "text/xml"
+      },
+      "receipt": {
+        "status": "pending",
+        "server_created_at": null,
+        "payload": null
+      }
     }
   ]
 }
