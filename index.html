@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHIP SIGNAL — Semiconductor Market Intelligence</title>
+  <meta name="description" content="반도체 시장을 둘러싼 환율과 생산 지표를 공식 원천에서 조회하고, 출처·시각·저장·장애 복구 과정을 직접 확인하는 모니터링 대시보드">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/charts.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="top">
+    <a class="brand" href="#overview">
+      <img src="favicon.svg" width="30" height="30" alt="">
+      <span><b>CHIP SIGNAL</b><small>Semiconductor Market Intelligence</small></span>
+    </a>
+    <div class="mode" id="mode" role="status"></div>
+    <div class="top-right">
+      <div class="last-ok"><small>마지막 정상 조회</small><span id="last-ok" class="mono">—</span></div>
+      <span id="top-status"></span>
+      <button type="button" id="refresh" class="primary">새로고침</button>
+    </div>
+  </header>
+  <div class="shell">
+    <nav class="side" aria-label="주 메뉴">
+      <a href="#overview">Overview<small>현재값과 출처</small></a>
+      <a href="#market">Market Analysis<small>추세·수익률·변동성</small></a>
+      <a href="#semiconductor">Semiconductor<small>생산지수·관심 종목</small></a>
+      <a href="#records">Daily Records<small>일별 기록·변화 계산</small></a>
+      <a href="#integrity">Data Integrity<small>원본·저장·화면 대조</small></a>
+      <a href="#lab">Failure Lab<small>장애 재현과 복구</small></a>
+      <a href="#audit">Audit Report<small>평가 기준 35개</small></a>
+      <p class="slogan">Monitor the Market.<br>Trust the Data.</p>
+    </nav>
+    <main id="main" tabindex="-1">
+      <div id="notice" role="alert"></div>
+      <section class="view" id="view-overview"></section>
+      <section class="view" id="view-market" hidden></section>
+      <section class="view" id="view-semiconductor" hidden></section>
+      <section class="view" id="view-records" hidden></section>
+      <section class="view" id="view-integrity" hidden></section>
+      <section class="view" id="view-lab" hidden></section>
+      <section class="view" id="view-audit" hidden></section>
+      <noscript>이 대시보드는 JavaScript가 필요합니다.</noscript>
+    </main>
+    <aside class="rail" id="rail" aria-label="보조 정보"></aside>
+  </div>
+  <footer>
+    <span>출처: European Central Bank (ECB) 유로 기준환율 · 미 연준 이사회 G.17. 정보 제공 목적의 학습용 화면이며 거래 기준이나 투자 권유가 아닙니다.</span>
+  </footer>
+</body>
+</html>

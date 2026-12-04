@@ -1,0 +1,19 @@
+{
+  "name": "chip-signal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CHIP SIGNAL — Semiconductor Market Intelligence. ALEPH T04 외부 데이터 모니터링 대시보드",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "collect": "node scripts/collect-live.mjs",
+    "receipt": "node scripts/confirm-receipt.mjs",
+    "verify:assets": "node scripts/verify-assets.mjs",
+    "verify:records": "node scripts/verify-records.mjs",
+    "verify:security": "node scripts/scan-secrets.mjs",
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "test:browser": "node tests/browser/run.mjs"
+  },
+  "devDependencies": { "playwright-core": "1.57.0" }
+}

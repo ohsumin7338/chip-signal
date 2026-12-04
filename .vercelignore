@@ -1,0 +1,11 @@
+node_modules
+.env
+.env.*
+.git
+.claude
+*.log
+*.tmp
+tests/unit
+tests/browser
+tests/evidence/screens
+scripts

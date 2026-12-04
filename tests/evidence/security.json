@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-04T14:27:58.168Z",
+  "files": 76,
+  "responses": 7,
+  "statuses": {
+    "/": 200,
+    "/api/quote": 200,
+    "/api/history": 200,
+    "/api/semiconductor": 200,
+    "/api/quote?signal=nope": 400,
+    "/.env": 404,
+    "/package.json": 404
+  },
+  "git": {
+    "scanned": false,
+    "commits": 0
+  },
+  "secrets": {
+    "findings": 0,
+    "items": []
+  },
+  "personal": {
+    "findings": 0,
+    "items": []
+  }
+}

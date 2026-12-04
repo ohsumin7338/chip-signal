@@ -1,0 +1,162 @@
+{
+  "checked_at": "2026-12-04T14:27:26.777Z",
+  "total": 31,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "package_id",
+      "ok": true,
+      "observed": "aleph-t04-real-information-board-public-contract-v2"
+    },
+    {
+      "name": "contract_version",
+      "ok": true,
+      "observed": "2.0.0"
+    },
+    {
+      "name": "fixture contract version",
+      "ok": true,
+      "observed": "1.1.0"
+    },
+    {
+      "name": "평가 기준 35개",
+      "ok": true,
+      "observed": "35개"
+    },
+    {
+      "name": "파일 목록 일치",
+      "ok": true,
+      "observed": "보관 18개 / 목록 17개 + manifest"
+    },
+    {
+      "name": "원본 SHA-256 README.md",
+      "ok": true,
+      "observed": "5017 bytes, b9d0d4c076f8…"
+    },
+    {
+      "name": "원본 SHA-256 adapter-reset.example.js",
+      "ok": true,
+      "observed": "7702 bytes, 94617445e79e…"
+    },
+    {
+      "name": "원본 SHA-256 criterion-registry.json",
+      "ok": true,
+      "observed": "14360 bytes, f645270a7872…"
+    },
+    {
+      "name": "원본 SHA-256 fixture-manifest.json",
+      "ok": true,
+      "observed": "1631 bytes, 97e0e7999135…"
+    },
+    {
+      "name": "원본 SHA-256 fixture.schema.json",
+      "ok": true,
+      "observed": "1869 bytes, 022a0f279fc7…"
+    },
+    {
+      "name": "원본 SHA-256 fixtures/auth-401.json",
+      "ok": true,
+      "observed": "591 bytes, 43137419d6cc…"
+    },
+    {
+      "name": "원본 SHA-256 fixtures/normal-d1-a.json",
+      "ok": true,
+      "observed": "939 bytes, 14bcc9267f40…"
+    },
+    {
+      "name": "원본 SHA-256 fixtures/normal-d1-b.json",
+      "ok": true,
+      "observed": "982 bytes, 4a9a688a94ac…"
+    },
+    {
+      "name": "원본 SHA-256 fixtures/normal-d2.json",
+      "ok": true,
+      "observed": "945 bytes, 8194b41d8183…"
+    },
+    {
+      "name": "원본 SHA-256 fixtures/offline.json",
+      "ok": true,
+      "observed": "539 bytes, 61760d554088…"
+    },
+    {
+      "name": "원본 SHA-256 fixtures/rate-429.json",
+      "ok": true,
+      "observed": "643 bytes, 788652bf624f…"
+    },
+    {
+      "name": "원본 SHA-256 fixtures/recover-d2.json",
+      "ok": true,
+      "observed": "979 bytes, fecab12b34fa…"
+    },
+    {
+      "name": "원본 SHA-256 fixtures/schema-break.json",
+      "ok": true,
+      "observed": "918 bytes, 21bef6532b1f…"
+    },
+    {
+      "name": "원본 SHA-256 fixtures/timeout.json",
+      "ok": true,
+      "observed": "548 bytes, 4516eca5129d…"
+    },
+    {
+      "name": "원본 SHA-256 normalized-reading.schema.json",
+      "ok": true,
+      "observed": "1448 bytes, fd073a784a38…"
+    },
+    {
+      "name": "원본 SHA-256 public-contract.json",
+      "ok": true,
+      "observed": "3855 bytes, 647d2ea2ce97…"
+    },
+    {
+      "name": "원본 SHA-256 reading-status.schema.json",
+      "ok": true,
+      "observed": "908 bytes, b84ab1cc8430…"
+    },
+    {
+      "name": "정규화 SHA-256 auth-401.json",
+      "ok": true,
+      "observed": "sha256-fb883bd9622b…"
+    },
+    {
+      "name": "정규화 SHA-256 normal-d1-a.json",
+      "ok": true,
+      "observed": "sha256-8eea6747114d…"
+    },
+    {
+      "name": "정규화 SHA-256 normal-d1-b.json",
+      "ok": true,
+      "observed": "sha256-1b2c45b5e0a2…"
+    },
+    {
+      "name": "정규화 SHA-256 normal-d2.json",
+      "ok": true,
+      "observed": "sha256-6663a1ffdf8b…"
+    },
+    {
+      "name": "정규화 SHA-256 offline.json",
+      "ok": true,
+      "observed": "sha256-433d2f64e470…"
+    },
+    {
+      "name": "정규화 SHA-256 rate-429.json",
+      "ok": true,
+      "observed": "sha256-eb752f360e3e…"
+    },
+    {
+      "name": "정규화 SHA-256 recover-d2.json",
+      "ok": true,
+      "observed": "sha256-8687be412b9f…"
+    },
+    {
+      "name": "정규화 SHA-256 schema-break.json",
+      "ok": true,
+      "observed": "sha256-63f4e87128a7…"
+    },
+    {
+      "name": "정규화 SHA-256 timeout.json",
+      "ok": true,
+      "observed": "sha256-fa4f741983b2…"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# 해시로 검증하는 원본은 줄바꿈을 포함해 한 바이트도 바꾸지 않는다
+assets/studio-task-assets/** -text
+data/live/raw/** -text

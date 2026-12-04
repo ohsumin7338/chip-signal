@@ -1,0 +1,28 @@
+@media (min-width: 1700px) {
+  .shell { grid-template-columns: 210px minmax(0, 1fr) 350px; }
+  body { font-size: 14.5px; }
+  .big { font-size: 54px; }
+}
+@media (max-width: 1240px) {
+  .shell { grid-template-columns: 160px minmax(0, 1fr); }
+  .rail { grid-column: 2; border-left: 0; border-top: 1px solid var(--line); grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+  .rail section + section { border-top: 0; padding-top: 0; }
+  .lab-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 860px) {
+  .top { height: auto; flex-wrap: wrap; padding: 8px 12px; gap: 8px 14px; position: static; }
+  .top-right { margin-left: 0; flex-wrap: wrap; }
+  .shell, .lab-grid, .quote, .two { grid-template-columns: minmax(0, 1fr); }
+  .rail { grid-column: 1; }
+  .side { position: static; height: auto; flex-direction: row; overflow-x: auto; padding: 0; border-right: 0; border-bottom: 1px solid var(--line); }
+  .side a { white-space: nowrap; border-left: 0; border-bottom: 3px solid transparent; }
+  .side a[aria-current] { border-bottom-color: var(--accent); }
+  .side a small, .slogan { display: none; }
+  .quote-src { border-left: 0; border-top: 1px solid var(--line); }
+  .strip { grid-template-columns: 1fr 1fr; }
+  .audit-row .kv { padding-left: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .chip.busy { animation: pulse 1.2s ease-in-out infinite alternate; }
+  @keyframes pulse { to { opacity: .45; } }
+}
