@@ -73,7 +73,7 @@ export function evaluate(n, ctx) {
     const recs = ctx.evidence?.records ?? [];
     const sealed = recs.filter((r) => r.receipt.status === 'confirmed').length;
     const days = new Set(recs.map((r) => r.record_date)).size;
-    if (recs.length !== 2 || days !== 2 || sealed !== 2) return unknown(`확정 기록 ${recs.length}/2건, 영수증 대조 ${sealed}/2건`);
+    if (recs.length !== 2 || days !== 2 || sealed !== 2) return unknown(`확정 기록 ${recs.length}/2건, 서로 다른 KST 날짜 ${days}개. 봉인 영수증은 이 화면에서 볼 수 없어 대조 ${sealed}/2건`);
     if (n === 22) return bool(ctx.receiptDates?.length === 2 && ctx.receiptDates[0] !== ctx.receiptDates[1], `영수증 KST 날짜 ${ctx.receiptDates?.join(', ')}`);
     if (n === 23) return bool(ctx.evidenceChecks.every((c) => c.ok === true && c.receiptOk), '두 기록의 원본·저장·화면·영수증 대조');
     return bool(ctx.evidenceDelta.ok, `재계산 ${ctx.evidenceDelta.recomputed} / 화면 ${ctx.evidenceDelta.shown}`);

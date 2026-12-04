@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T15:15:25.902Z",
+  "checked_at": "2026-12-04T15:30:49.326Z",
   "total": 18,
   "failed": 0,
   "results": [
@@ -7,109 +7,109 @@
       "name": "[실제 원천] 첫 방문에서 조회·저장·정합성 일치, 외부 직접 호출 없음",
       "ok": true,
       "observed": "값 1,425.57",
-      "ms": 5385
+      "ms": 6239
     },
     {
       "name": "[실제 원천] Audit 검사 실행: NOT_MET 0건, 미검증은 미검증으로 남음",
       "ok": true,
       "observed": "MET 20, NOT_MET 0, 미검증 15",
-      "ms": 5025
+      "ms": 6636
     },
     {
       "name": "[실제 원천] 1366×768 전체 화면: 가로 넘침·콘솔 오류 없음",
       "ok": true,
       "observed": null,
-      "ms": 5270
+      "ms": 8427
     },
     {
       "name": "[실제 원천] 1920×1080 전체 화면: 가로 넘침·콘솔 오류 없음",
       "ok": true,
       "observed": null,
-      "ms": 7082
+      "ms": 8502
     },
     {
       "name": "[실제 원천] 390×844 전체 화면: 가로 넘침·콘솔 오류 없음",
       "ok": true,
       "observed": null,
-      "ms": 6104
+      "ms": 6089
     },
     {
       "name": "[모의 원천] 같은 KST 날짜 3회 성공 → 1행, record_id 유지",
       "ok": true,
       "observed": "23:59:59 KST까지 1행",
-      "ms": 363
+      "ms": 374
     },
     {
       "name": "[모의 원천] KST 자정이 지나면 새 행, 이전 행 보존, 변화량·화면 일치",
       "ok": true,
       "observed": "▲ +7.01 KRW/EUR",
-      "ms": 129
+      "ms": 193
     },
     {
       "name": "[모의 원천] 새로고침 뒤에도 기록 유지",
       "ok": true,
       "observed": null,
-      "ms": 358
+      "ms": 1095
     },
     {
       "name": "[모의 원천] 실제 조회 경로의 timeout: 값·행 유지, stale 표시, 다시 시도로 회복",
       "ok": true,
       "observed": null,
-      "ms": 801
+      "ms": 1202
     },
     {
       "name": "[모의 원천] 실제 조회 경로의 auth: 값·행 유지, stale 표시, 다시 시도로 회복",
       "ok": true,
       "observed": null,
-      "ms": 407
+      "ms": 2642
     },
     {
       "name": "[모의 원천] 실제 조회 경로의 rate_limit: 값·행 유지, stale 표시, 다시 시도로 회복",
       "ok": true,
       "observed": null,
-      "ms": 388
+      "ms": 882
     },
     {
       "name": "[모의 원천] 실제 조회 경로의 offline: 값·행 유지, stale 표시, 다시 시도로 회복",
       "ok": true,
       "observed": null,
-      "ms": 313
+      "ms": 560
     },
     {
       "name": "[모의 원천] 실제 조회 경로의 schema_error: 값·행 유지, stale 표시, 다시 시도로 회복",
       "ok": true,
       "observed": null,
-      "ms": 300
+      "ms": 527
     },
     {
       "name": "[모의 원천] 저장 실패는 성공으로 표시하지 않고 기존 기록을 지킨다",
       "ok": true,
       "observed": null,
-      "ms": 198
+      "ms": 309
     },
     {
       "name": "[모의 원천] 두 탭이 동시에 조회해도 같은 날짜는 1행",
       "ok": true,
       "observed": null,
-      "ms": 1053
+      "ms": 1689
     },
     {
       "name": "[모의 원천] 한 번도 성공한 적 없으면 숫자 대신 데이터 없음",
       "ok": true,
       "observed": null,
-      "ms": 1543
+      "ms": 2028
     },
     {
       "name": "Failure Lab: 초기화해도 실제 기록은 그대로이고 외부 조회가 없다",
       "ok": true,
       "observed": null,
-      "ms": 2379
+      "ms": 2427
     },
     {
       "name": "[시험용 가짜 영수증] 2건이 모두 맞을 때만 C22~C24가 MET, 값이 어긋나면 NOT_MET",
       "ok": true,
       "observed": "보합(0) 변화도 그대로 계산",
-      "ms": 6509
+      "ms": 5825
     }
   ]
 }

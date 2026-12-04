@@ -104,7 +104,7 @@ function renderOverview() {
         h('p', { class: 'note' }, '1유로를 사는 데 필요한 원화입니다. 오르면 원화 약세를 뜻합니다.')),
       h('div', { class: 'quote-src' }, r ? h('dl', { class: 'kv' }, [
         ['출처', [f('source_name', r.source_name)]],
-        ['출처 URL', h('a', { href: r.source_url, target: '_blank', rel: 'noreferrer', data: { f: 'source_url' } }, 'eurofxref-daily.xml')],
+        ['출처 URL', h('a', { href: r.source_url, target: '_blank', rel: 'noreferrer', data: { f: 'source_url' } }, r.source_url)],
         ['원천 고시 시각', r.source_time ? f('source_time', formatKst(r.source_time)) : h('span', { class: 'warn-text' }, '원천이 제공하지 않음')],
         ['환율 기준일', cap?.source?.reference_date ?? '—'],
         ['조회 시각', [f('fetched_at', formatKst(r.fetched_at)), app.session?.cacheHit && h('span', { class: 'dim' }, ' · 서버가 30초 이내 응답을 재사용함(새 조회 아님)')]],
@@ -234,7 +234,7 @@ function evidenceBrief() {
 function renderRecords() {
   const ev = orderedEvidence();
   const ops = [...(app.state?.daily_readings ?? [])];
-  const link = (u) => h('a', { href: u, target: '_blank', rel: 'noreferrer', data: { f: 'source_url' } }, 'eurofxref-daily.xml');
+  const link = (u) => h('a', { href: u, target: '_blank', rel: 'noreferrer', class: 'url', data: { f: 'source_url' } }, u);
   const last = ev.length === 2 ? ev : null;
   const cmp = last && compare(last[0], last[1]);
   fill(el('records'),
@@ -244,8 +244,9 @@ function renderRecords() {
       h('p', { class: 'note' }, '배포 파일에 고정된 실제 조회 기록입니다. 방문자가 다시 조회해도 바뀌거나 늘어나지 않습니다.'),
       ev.length ? table(['KST 조회 날짜', { t: '값', num: true }, '단위', '출처', '원천 고시 시각', '조회 시각', '시간대', '영수증 대조'], ev.map((r) => h('tr', { data: { record: `evidence:${r.record_date}` } },
         h('td', { class: 'mono' }, h('span', { data: { f: 'record_date' } }, r.record_date), h('div', { class: 'dim', data: { f: 'signal_id' } }, r.signal_id)), h('td', { class: 'num' }, h('span', { data: { f: 'normalized_value' } }, fmtValue(r.normalized_value))), h('td', {}, h('span', { data: { f: 'unit' } }, r.unit)), h('td', {}, h('div', { data: { f: 'source_name' } }, r.reading.source_name), link(r.reading.source_url)),
-        h('td', { class: 'mono' }, h('span', { data: { f: 'source_time' } }, formatKst(r.reading.source_time))), h('td', { class: 'mono' }, h('span', { data: { f: 'fetched_at' } }, formatKst(r.reading.fetched_at))), h('td', {}, h('span', { data: { f: 'record_timezone' } }, r.reading.record_timezone)),
-        h('td', { class: r.receipt.status === 'confirmed' ? 'ok-text' : 'warn-text' }, r.receipt.status === 'confirmed' ? '✓ 일치' : '대조 전')))) : h('p', { class: 'empty' }, '확정 기록이 없습니다.'),
+        h('td', { class: 'mono' }, h('span', { data: { f: 'source_time' } }, formatKst(r.reading.source_time)), h('div', { class: 'dim utc' }, r.reading.source_time)), h('td', { class: 'mono' }, h('span', { data: { f: 'fetched_at' } }, formatKst(r.reading.fetched_at))), h('td', {}, h('span', { data: { f: 'record_timezone' } }, r.reading.record_timezone)),
+        h('td', { class: r.receipt.status === 'confirmed' ? 'ok-text' : 'dim' }, r.receipt.status === 'confirmed' ? '✓ 일치' : '채점 때 대조')))) : h('p', { class: 'empty' }, '확정 기록이 없습니다.'),
+      ev.length === 2 && ev.some((r) => r.receipt.status !== 'confirmed') && h('p', { class: 'note' }, '두 기록은 조회한 날 ALEPH 플랫폼의 과정 기록에도 같은 URL·시각·값·단위로 남겼습니다. 봉인 영수증의 발급 시각은 학생 화면에 보이지 않아 이 사이트에서는 대조하지 못했고, 일치로 표시하지 않습니다.'),
       cmp ? h('div', { class: 'calc' }, h('div', {}, `${last[1].record_date} ${fmtValue(last[1].normalized_value)} − ${last[0].record_date} ${fmtValue(last[0].normalized_value)}`), h('div', {}, `${consecutive(last[0], last[1]) ? '전일 대비' : '이전 조회 기록 대비'} `, changeNode(cmp, { field: 'evidence_delta' }), ' · ', pctNode(pctChange(last[1].normalized_value, last[0].normalized_value))))
         : h('div', { class: 'calc' }, `변화량 계산에는 2건이 필요합니다 (현재 ${ev.length}건)`)),
     h('section', { class: 'panel' },

@@ -51,4 +51,6 @@ table.compact td { padding: 4px 10px 4px 0; }
 tr.sep td { border-top: 1px solid var(--line); color: var(--dim); }
 button, .num, td .unit { white-space: nowrap; }
 td, th { overflow-wrap: break-word; }
+a.url { display: inline-block; min-width: 190px; overflow-wrap: anywhere; }
+.utc { white-space: nowrap; font-size: 11px; }
 td.any { overflow-wrap: anywhere; }
