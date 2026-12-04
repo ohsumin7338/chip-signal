@@ -14,7 +14,7 @@
 | T04-C08 | 실제 조회 화면에 조회 시각이 표시된다. | 자체 점검 MET | Overview·Data Integrity, 실제 ECB 조회 (browser.json) |
 | T04-C09 | 실제 조회 화면에 기준 시간대가 표시된다. | 자체 점검 MET | Overview·Data Integrity, 실제 ECB 조회 (browser.json) |
 | T04-C10 | 정상 한 건의 원자료·저장값·화면값이 일치한다. | 자체 점검 MET | Overview·Data Integrity, 실제 ECB 조회 (browser.json) |
-| T04-C11 | 브라우저 코드·배포 파일·네트워크 응답·Git 기록에 비밀키 원문이 0건이다. | 미검증 | 소스·API 응답 0건(security.json). Git 이력이 아직 없음 |
+| T04-C11 | 브라우저 코드·배포 파일·네트워크 응답·Git 기록에 비밀키 원문이 0건이다. | 자체 점검 MET | 로컬 소스·API 응답·Git 전체 이력 0건(security.json). 실제 배포 주소의 응답은 공개 뒤 다시 확인 |
 | T04-C12 | 느린 외부 응답을 합성 재생하면 별도 실패 상태가 표시된다. | 자체 점검 MET | Failure Lab 공식 fixture 재생 (browser.json, npm test) |
 | T04-C13 | 외부 원천의 401 또는 403 거절을 합성 재생하면 별도 실패 상태가 표시된다. | 자체 점검 MET | Failure Lab 공식 fixture 재생 (browser.json, npm test) |
 | T04-C14 | 외부 원천의 호출 제한을 합성 재생하면 별도 실패 상태가 표시된다. | 자체 점검 MET | Failure Lab 공식 fixture 재생 (browser.json, npm test) |
